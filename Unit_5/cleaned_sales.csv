@@ -1,0 +1,16 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1001,2026-12-01,North,Electronics,Mouse,2.0,500.0,1000.0
+1002,2026-12-02,South,Books,Python Book,3.0,400.0,1200.0
+1003,2026-12-03,East,Electronics,Keyboard,1.0,1200.0,1200.0
+1004,2026-12-04,West,Home,Lamp,2.0,750.0,1500.0
+1005,2026-12-05,North,Books,DSA Book,4.0,350.0,1400.0
+1006,2026-12-06,South,Home,Bottle,5.0,200.0,1000.0
+1007,2026-12-07,East,Books,Java Book,2.0,450.0,900.0
+1008,2026-12-08,West,Electronics,Headphones,2.0,525.0,1050.0
+1009,2026-12-09,North,Home,Clock,1.0,600.0,600.0
+1010,2026-12-10,South,Electronics,Webcam,2.0,900.0,1800.0
+1011,2026-12-11,East,Home,Chair,1.0,2500.0,2500.0
+1012,2026-12-12,West,Books,AI Book,3.0,550.0,1650.0
+1013,2026-12-13,North,Electronics,USB,6.0,150.0,900.0
+1014,2026-12-14,South,Home,Mat,2.0,300.0,600.0
+1015,2026-12-15,East,Books,ML Book,2.0,650.0,1300.0

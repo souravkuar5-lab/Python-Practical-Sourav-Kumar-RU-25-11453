@@ -1,0 +1,73 @@
+{
+    "summary_by_branch": {
+        "CSE": {
+            "mean": 76.5,
+            "min": 55.0,
+            "max": 91.0,
+            "count": 4
+        },
+        "AIML": {
+            "mean": 73.0,
+            "min": 48.0,
+            "max": 95.0,
+            "count": 3
+        },
+        "ECE": {
+            "mean": 61.33,
+            "min": 39.0,
+            "max": 83.0,
+            "count": 3
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": 1,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya",
+            "Branch": "AIML",
+            "Score": 76.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Kabir",
+            "Branch": "CSE",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Meera",
+            "Branch": "ECE",
+            "Score": 62.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Isha",
+            "Branch": "ECE",
+            "Score": 83.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Sara",
+            "Branch": "AIML",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Tara",
+            "Branch": "CSE",
+            "Score": 72.0,
+            "Status": "Pass"
+        }
+    ]
+}

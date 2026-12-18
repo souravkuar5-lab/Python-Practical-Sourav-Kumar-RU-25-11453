@@ -1,0 +1,1 @@
+SERVER LOG ANALYSIS REPORT\nTotal lines: 1\nTotal words: 97\nTotal characters: 957\nSeverity counts:\n  INFO: 1\n  WARNING: 0\n  ERROR: 0\nTop 5 frequent message words:\n  info: 12\n  request: 5\n  completed\n2026-12-18: 4\n  warning: 4\n  processed\n2026-12-18: 4\n
