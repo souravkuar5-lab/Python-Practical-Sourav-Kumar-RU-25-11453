@@ -29,4 +29,4 @@ Run each `.py` file from its own unit folder using Python 3. For Unit 5, install
 pip install pandas numpy matplotlib
 ```
 
-The programs in Unit 4 and Unit 5 create their supporting data/report/chart files when executed. Keep those generated files in the same unit folder before pushing the repository to GitHub.
+
